@@ -4,7 +4,7 @@ When submitting an issue please include :
 * A description of the bug , 
 * How it can be reproduced , 
 * A screenshot of the developer console (press F12 and press on the console tab) 
-* And a screenshot of the background page console (Open the chrome extensions settings , tick the developer mode box , find SkyX and click on the "Inspect views : **background page**" button.
+* (Optional) A screenshot of the background page console (Open the chrome extensions settings , tick the developer mode box , find SkyX and click on the "Inspect views : **background page**" button.
 
 ## Feature Request ##
 Please open an issue describing what you would like us to add in the Plugin Manager.
